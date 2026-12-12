@@ -52,7 +52,9 @@ A **VPS** is a small server you control. It is the cheapest way to run several b
 
 ## Running it on your own computer
 
-You can. Open a terminal in your bot's folder and run:
+The easiest way is the [DisFuse desktop app](../Desktop/introduction.md). Click **Run** in your project and the app installs everything and starts your bot, with a live console, crash restarts and a menu bar or tray icon to keep it going. See [Hosting your bot on this computer](../Desktop/hosting.md).
+
+To do it by hand instead, open a terminal in your exported bot's folder and run:
 
 ```bash
 npm install

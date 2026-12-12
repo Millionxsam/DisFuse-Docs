@@ -17,7 +17,7 @@ Yes. The editor, Insights, Control, Websites and Version Control are all free, w
 
 ### Does DisFuse host my bot?
 
-No. DisFuse builds your bot's code; you download it and run it somewhere. See [Running your bot](../Guide/running-your-bot.md) for a list of hosts.
+Not on DisFuse's servers. DisFuse builds your bot's code, and you run it somewhere: on a host, or on your own computer with the [DisFuse desktop app](../Desktop/introduction.md), which has a **Run** button that starts your bot right there. See [Running your bot](../Guide/running-your-bot.md) for a list of hosts.
 
 ### Can I use DisFuse on a phone or tablet?
 
@@ -87,7 +87,9 @@ Check your host's console. The error is usually in the first few lines. See [Tro
 
 ### Do I have to re-export after every change?
 
-Yes. The export is a snapshot. Change your blocks and your host is still running the old code until you upload a new one.
+On a host, yes. The export is a snapshot. Change your blocks and your host is still running the old code until you upload a new one.
+
+In the [desktop app](../Desktop/hosting.md), there's nothing to export: click **Restart with changes** and your bot restarts with your latest blocks.
 
 ### Where do I put my bot token?
 

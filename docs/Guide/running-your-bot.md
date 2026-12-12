@@ -6,6 +6,10 @@ sidebar_position: 11
 
 DisFuse writes your bot's code. Something has to run it, and that something is a host: a computer that stays on, all the time, with your bot's files on it.
 
+:::tip Run it on your own computer
+With the [DisFuse desktop app](../Desktop/introduction.md) you can skip exporting: click **Run** and your bot starts on your computer, with a live console. Great for building and testing. See [Hosting your bot on this computer](../Desktop/hosting.md).
+:::
+
 ## Export your bot
 
 Click **Export** in the editor toolbar.

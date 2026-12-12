@@ -46,13 +46,14 @@ Almost anything a Discord bot can do:
 2. [Create a DisFuse project](Guide/creating-a-project.md) for it
 3. [Learn your way around the editor](Guide/the-editor.md)
 4. [Build your first slash command](Interactions/slash.md)
-5. [Export the code and run it](Guide/running-your-bot.md)
+5. [Export the code and run it](Guide/running-your-bot.md), or press **Run** in the [desktop app](Desktop/hosting.md)
 
 Then you have a fully functioning Discord bot.
 
 ## Where to go next
 
 - **[DisFuse Builder](Builder/introduction.md)** covers the no-code editor: commands, events, steps and values.
+- **[The Desktop App](Desktop/introduction.md)** covers DisFuse for macOS and Windows, which runs your bot right on your computer.
 - **[Blocks](Blocks/using-blocks.md)** is the block editor's reference: one page for every category in the toolbox.
 - **[Interactions](Interactions/interactions.md)** covers slash commands, context menus and modals in depth.
 - **[Features](Features/premium.md)** covers everything outside the editor: Insights, Control, Websites and the Workshop.

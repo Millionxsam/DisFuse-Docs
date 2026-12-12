@@ -103,6 +103,12 @@ What your bots are set up to run with when you [export](../Guide/running-your-bo
 
 These are the defaults for every project. To use something else for one bot, change it in that project's [settings](../Guide/project-settings.md#export).
 
+## Desktop app
+
+Only in the [DisFuse desktop app](../Desktop/introduction.md): starting at login, the menu bar or tray icon, notifications for hosted bots, keeping the computer awake, and updates. These are saved on the computer, not on your account.
+
+See [Desktop app settings](../Desktop/settings.md).
+
 ## Premium
 
 Your subscription: what plan you are on, when it renews, and how to change or cancel it.
