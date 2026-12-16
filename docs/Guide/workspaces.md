@@ -50,14 +50,14 @@ Around five to ten workspaces is comfortable. Beyond that, finding the right tab
 - The bot token and project settings
 - The database file, once created
 - [Collaborators](collaboration.md)
+- [Variables](../Blocks/variables.md)
 
 **Belongs to one workspace:**
 
 - Blocks
-- [Variables](../Blocks/variables.md)
 - [Functions](../Blocks/functions.md)
 
-Variables and functions do not cross workspaces. If two workspaces both need a `formatBalance` function, define it in both, or keep everything that needs it in one.
+Every workspace has the same variables, so a variable made in one can be used in all of them. Functions do not cross workspaces. If two workspaces both need a `formatBalance` function, define it in both, or keep everything that needs it in one.
 
 ## Moving blocks between workspaces
 

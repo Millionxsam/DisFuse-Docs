@@ -21,13 +21,15 @@ Drag the `set` block into your code, plug a value into it, and then use the plai
 
 ## Naming
 
-Give variables names that say what they hold. `targetMember` is easier to work with a month later than `m`. Names cannot contain spaces at the start or end, and every variable in a workspace must have a unique name.
+Give variables names that say what they hold. `targetMember` is easier to work with a month later than `m`. Names cannot contain spaces at the start or end, and every variable in a project must have a unique name.
 
-To rename or delete a variable, right-click any of its blocks and choose the option from the menu. Renaming updates every block that uses it.
+To rename or delete a variable, right-click any of its blocks and choose the option from the menu. Renaming updates every block that uses it, in every workspace. A variable that blocks in another workspace still use can't be deleted until those blocks stop using it.
 
 ## Scope
 
-A variable belongs to the workspace it was created in. Two workspaces in the same project can both have a variable called `count`, and they are separate boxes.
+Variables belong to the whole project, so every workspace shares the same set. A variable created in one workspace can be picked from the dropdown in every other workspace, and `count` is the same box wherever you use it.
+
+Projects made before variables were shared could have a variable with the same name in two workspaces. Those were always separate boxes, so they stay separate: the second one gets a number at the end of its name, like `count2`. If you meant them to be the same variable, pick `count` in the blocks that use `count2`, then delete `count2`.
 
 A variable set inside an event block is still there after the event finishes, so a variable is not a good way to hold something for one command only. If you need a value to survive a restart, put it in a [database](Databases/simple.md) instead.
 
