@@ -75,7 +75,7 @@ Where your blocks live.
 
 ![The canvas menu](../Features/media/editor-context-menu.png)
 
-Options for the whole workspace: paste a copied block where you clicked, undo, redo, clean up the layout, collapse or expand every block, delete everything, move blocks to another workspace, and **Save Workspace as Template**.
+Options for the whole workspace: paste a copied block where you clicked, undo, redo, clean up the layout, collapse or expand every block, delete everything, move blocks to another workspace, **Save Workspace as Template**, and **Save Workspace as Image**.
 
 ### Right-click on a block
 
@@ -93,8 +93,24 @@ A few more appear depending on the block:
 | **Copy JavaScript Code** | Copies the code this block generates. |
 | **Move to workspace** | Moves the block to another [workspace](workspaces.md). |
 | **Save as Template** | Starts a new [template](templates.md) from a copy of this block. |
+| **Save as Image** | Downloads a picture of this block. See [Saving blocks as an image](#saving-blocks-as-an-image). |
 
 **Disable** is worth knowing. A disabled block stays where it is but is left out of the exported code, which is the neat way to switch a feature off without losing the work.
+
+### Saving blocks as an image
+
+Right-click a block and choose **Save as Image**, or right-click the canvas and choose **Save Workspace as Image** to get a picture of every block on the workspace. Saving a block includes everything inside it and below it in its stack.
+
+![Saving blocks as an image](../Features/media/editor-save-as-image.png)
+
+A preview shows the picture before you download it. Pick a format, then press **Download**:
+
+| Format | Best for |
+| --- | --- |
+| **PNG** | Sharing in Discord or anywhere else that takes pictures. It's saved at twice the size of the blocks at 100% zoom, so the text stays sharp. |
+| **SVG** | Stays sharp at any size, so it's good for guides and documents. |
+
+Both have a transparent background, and the file is named after the workspace.
 
 ### The corner controls
 
