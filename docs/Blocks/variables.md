@@ -19,6 +19,16 @@ The Variables category is empty until you make your first variable. Click **Crea
 
 Drag the `set` block into your code, plug a value into it, and then use the plain `<name>` block anywhere you want that value.
 
+## Finding a variable
+
+When a project has lots of variables, the search box and sort menu under **Create variable...** help you find the one you need. Type part of a name to only show the variables that contain it, and pick **A–Z**, **Z–A**, **Newest** or **Oldest** to change the order. The sort you pick is remembered.
+
+![Searching the Variables category](media/categories/variables-search.png)
+
+Clicking the name on a variable block opens a dropdown to switch it to another variable. That dropdown has its own search box: start typing to narrow the list, then press **Enter** to pick the first match, or use the arrow keys to choose another one.
+
+![Searching a variable dropdown](media/blocks/variables_dropdown_search.png)
+
 ## Naming
 
 Give variables names that say what they hold. `targetMember` is easier to work with a month later than `m`. Names cannot contain spaces at the start or end, and every variable in a project must have a unique name.
