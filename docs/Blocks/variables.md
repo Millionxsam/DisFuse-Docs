@@ -47,9 +47,30 @@ A variable set inside an event block is still there after the event finishes, so
 Variables live in your bot's memory. When the bot restarts, every variable goes back to being empty. Balances, levels, warnings and settings all need a database.
 :::
 
-## Loop variables
+## Local variables
 
-Blocks that loop create their own variable for the current item, and it is filled in for you. `for each item in list` gives you `i`, `for each member in server` gives you `current member in loop`, and so on. You do not need to create those yourself.
+Loops and functions have variables of their own, called local variables. `count with` and `for each item in list` have one each, named in the text box on the block, and a [function](functions.md) has one for each of its inputs. They are filled in for you, so you do not need to create them in the Variables category.
+
+![A for each loop using its local variable](media/blocks/local_example.png)
+
+A local variable only exists inside its loop or function. Two loops can both use the name `item` without getting in each other's way, and neither changes a normal variable called `item`.
+
+| Block | What it does |
+| --- | --- |
+| ![local](media/blocks/local_get.png) | Reads a local variable. |
+| ![set local](media/blocks/local_set.png) | Changes a local variable until the loop moves on or the function ends. |
+
+Both blocks are in the **Loops** and **Functions** categories. Drop one inside a loop or function and it picks the closest local variable. Use its dropdown to choose another one. You can also right-click the loop or function and choose **Create 'get item'**.
+
+Outside its loop or function, a local variable block shows a warning and does nothing. If a loop is inside another loop and both use the same name, the blocks inside the inner loop use the inner loop's variable.
+
+Renaming the variable on the loop, or the input in the function's gear menu, renames it in the blocks that use it.
+
+:::note
+Loops and functions you added before local variables existed still use normal variables, and keep working the same way. To use local variables, replace them with new ones from the toolbox.
+:::
+
+Loops built for Discord objects have their own blocks instead. For example, `for each member in server` gives you `current member in loop`.
 
 ## Example
 

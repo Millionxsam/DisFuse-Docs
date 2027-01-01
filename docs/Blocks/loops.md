@@ -31,13 +31,13 @@ A `while` loop whose condition never becomes false will hang your bot. Make sure
 
 ![The count block](media/blocks/controls_for.png)
 
-Counts from one number to another, storing the current number in a variable. `count with i from 1 to 10 by 1` gives you 1, 2, 3 and so on up to 10. Change the `by` value to count in steps, or make it negative to count down.
+Counts from one number to another, storing the current number in a [local variable](variables.md#local-variables). Type its name in the text box. `count with i from 1 to 10 by 1` gives you 1, 2, 3 and so on up to 10. Change the `by` value to count in steps, or make it negative to count down.
 
 ### for each item in list
 
 ![The for each block](media/blocks/controls_forEach.png)
 
-Runs once for every item in a list, putting the current item in a variable. This is the loop you want whenever you already have a list, such as the results of a database query or a list you built with the [Lists](lists.md) blocks.
+Runs once for every item in a list, putting the current item in a [local variable](variables.md#local-variables). Type its name in the text box, and read it inside the loop with the `local` block. This is the loop you want whenever you already have a list, such as the results of a database query or a list you built with the [Lists](lists.md) blocks.
 
 ### break out of loop
 

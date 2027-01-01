@@ -33,7 +33,7 @@ Leaves the function early when a condition is true. Useful for guard checks at t
 
 ## Inputs
 
-Click the gear on a function definition to add **inputs**. Each input becomes a hole on the call block and a variable inside the function.
+Click the gear on a function definition to add **inputs**. Each input becomes a hole on the call block and a [local variable](variables.md#local-variables) inside the function. Read it with the `local` block. It only exists in that function, so other functions can use the same input names.
 
 A `logModerationAction` function might take `action`, `target` and `reason` as inputs, so every command that moderates can call it with its own values and get an identically formatted log entry.
 
